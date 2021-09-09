@@ -1,0 +1,1 @@
+This project aims to process and visualize data from the ParCzech dataset. The visualizations will be available on an interactive website, which will let the user explore all the statistics we compute over the dataset. Aside from the website, there is also the `docs/statistics_examples` directory in this repository, where offline visualizations are available.
