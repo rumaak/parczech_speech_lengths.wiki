@@ -1,3 +1,5 @@
+Important note: the reader is highly advised to read the [Data preprocessing](https://github.com/rumaak/parczech_speech_lengths/wiki/Data-preprocessing) wiki page before proceeding to this one.
+
 Computing and visualizing statistics. Plots and aggregated statistics are saved to the `samples/sample_statistics_output/` directory;  results are presented in the `docs/statistics_examples/` directory.
 
 ### Precomputed data
