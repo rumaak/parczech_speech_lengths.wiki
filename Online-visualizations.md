@@ -13,7 +13,7 @@ INFO:     Application startup complete.
 ```
 
 ### Accessing and using the web page
-As of right now, only the partial implementation of the server API is available. However, we can still inspect and test the API even without front-end set up. To do that, visit the `http://127.0.0.1:8000/docs` page. Currently implemented routes can be found there, but note that not all of them are completely implemented.
+As of right now, only a partial implementation of the server API is available. However, we can still inspect and test the API even without front-end set up. To do that, visit the `http://127.0.0.1:8000/docs` page. Currently implemented routes can be found there, but note that not all of them are completely implemented.
 
 As an example, take the `/single/interval` route. Clicking on the corresponding bar expands a panel with details. Click on `Try it out` and paste the following request into the `Request body` field:
 
